@@ -1,6 +1,7 @@
 #Live Demo  : https://student-smart-campus-ai-bbz5.onrender.com/
 
-🎓 Student Smart Campus AI System
+
+#🎓 Student Smart Campus AI System
 
 A complete, production-ready, dark-themed **Student Smart Campus AI System** built using **Python, Streamlit, Plotly, and JSON Flat-File Database**.
 
