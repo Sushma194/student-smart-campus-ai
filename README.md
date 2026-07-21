@@ -142,3 +142,6 @@ Manual Render Web Service Configuration:
 - **Auto-Initialization:** Automatically creates the `database/` directory and pre-populates all `.json` files if missing.
 - **Input Sanitization:** Validates emails, passwords, student ID formatting, and number bounds.
 - **Audit Tracking:** Logs every modification continuously to `history.json`.
+
+
+Live Link   : https://student-smart-campus-ai-bbz5.onrender.com/
