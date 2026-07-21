@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Annual AI & Robotics Hackathon 2026",
+        "description": "Join the 48-hour campus hackathon! Cash prizes up to $5,000 for top innovative solutions.",
+        "date": "2026-07-25",
+        "posted_by": "Dean of Student Affairs"
+    },
+    {
+        "id": 2,
+        "title": "Campus Placement Drive - Tech Giants",
+        "description": "Top tech companies visiting campus for internship & full-time recruitment for 3rd & 4th year students.",
+        "date": "2026-07-30",
+        "posted_by": "Career Guidance Cell"
+    },
+    {
+        "id": 3,
+        "title": "Annual Sports & Cultural Meet",
+        "description": "Registrations open for intra-university football, basketball, chess, and music competitions.",
+        "date": "2026-08-05",
+        "posted_by": "Sports Council"
+    }
+]

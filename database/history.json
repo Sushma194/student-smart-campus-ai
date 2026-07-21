@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "2026-07-21 12:45:05",
+        "user": "alex.morgan@campus.edu",
+        "action": "Student Added",
+        "description": "Added student shanvitha (SHANVII) to Computer Science."
+    },
+    {
+        "timestamp": "2026-07-21 12:44:09",
+        "user": "alex.morgan@campus.edu",
+        "action": "User Login",
+        "description": "Student logged in via quick demo button."
+    },
+    {
+        "timestamp": "2026-07-21 12:40:34",
+        "user": "admin@campus.edu",
+        "action": "User Login",
+        "description": "Admin logged in via quick demo button."
+    },
+    {
+        "timestamp": "2026-07-21 09:00:00",
+        "user": "System Admin",
+        "action": "System Boot",
+        "description": "Student Smart Campus AI Database initialized successfully."
+    },
+    {
+        "timestamp": "2026-07-21 10:15:30",
+        "user": "admin@campus.edu",
+        "action": "Student Added",
+        "description": "Added student Aarav Sharma (STU1006) to Computer Science department."
+    }
+]

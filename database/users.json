@@ -1,0 +1,24 @@
+[
+    {
+        "full_name": "Admin Officer",
+        "student_id": "ADM001",
+        "email": "admin@campus.edu",
+        "mobile": "+19876543210",
+        "department": "Computer Science",
+        "year": "Faculty / Staff",
+        "password": "4c06a2272b7785b954098a9d1ef5c682c4c5812749d1cae27225d9d1a396ff99",
+        "role": "Admin",
+        "created_at": "2026-01-10 09:00:00"
+    },
+    {
+        "full_name": "Alex Morgan",
+        "student_id": "STU1001",
+        "email": "alex.morgan@campus.edu",
+        "mobile": "+19876543211",
+        "department": "Computer Science",
+        "year": "3rd Year",
+        "password": "abecf742497b557f95ee1839e2472c1460a92ce10982ff7594d736c1ad814c42",
+        "role": "Student",
+        "created_at": "2026-01-12 10:15:00"
+    }
+]

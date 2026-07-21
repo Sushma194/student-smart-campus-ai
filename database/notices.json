@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Mid-Semester Examination Schedule Released",
+        "content": "The mid-semester examination timetable is now available on the official portal. Exams begin Aug 10.",
+        "date": "2026-07-20",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "title": "Library Extended Hours for Exam Preparation",
+        "content": "Central Library will remain open 24/7 starting Aug 1st to support students preparing for finals.",
+        "date": "2026-07-18",
+        "priority": "Medium"
+    },
+    {
+        "id": 3,
+        "title": "Campus Wi-Fi Maintenance Notice",
+        "content": "Scheduled Wi-Fi upgrades on Saturday 2:00 AM - 5:00 AM. Internet access may be intermittently disrupted.",
+        "date": "2026-07-15",
+        "priority": "Low"
+    }
+]
